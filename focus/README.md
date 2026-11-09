@@ -26,3 +26,6 @@ npm run build
 - Distinct warm editorial UI with responsive layout
 
 Data is stored in the current browser using LocalStorage. No backend is required.
+
+## 🌐 Live Demo
+https://focus-pomodoro-study-timer.vercel.app/
