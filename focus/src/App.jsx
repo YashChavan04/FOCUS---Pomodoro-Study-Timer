@@ -44,11 +44,11 @@ export default function App() {
 
   useEffect(() => saveAppData({ settings, sessions }), [settings, sessions])
 
-  const addFocusSession = useCallback(minutes => {
+  const addFocusSession = useCallback(seconds => {
     setSessions(current => [...current, {
       id: `${Date.now()}-${Math.random().toString(16).slice(2)}`,
       type: 'focus',
-      minutes,
+      seconds,
       completedAt: new Date().toISOString(),
     }])
     setNotice('Focus session completed. Nice work!')
